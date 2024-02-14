@@ -4,6 +4,8 @@ Description:
 Mathew J. Heath Van Horn 
 Joe Eastman 
 
+Link to textbook: https://eaglepubs.erau.edu/mastering-enterprise-networks-labs/
+
 ***
 ## Section 1 
 
