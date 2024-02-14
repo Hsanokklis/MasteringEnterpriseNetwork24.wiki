@@ -35,7 +35,7 @@
 * **Download** the image for **VirtualBox**
 * Extract (unzip) the .zip file that was downloaded - it will extract to an OVA file
 * Download and launch [VirtualBox](https://www.virtualbox.org/wiki/Downloads) 
-* Select **File** --> **Import Appliance** --> **Import** (F[Figure 1](https://github.com/Hsanokklis/MasteringEnterpriseNetwork24/assets/113212665/5abb6595-5aba-40c7-bbe1-ffd502297d5b)) and navigate to the .ova file that you just downloaded and unzipped. In this example, our .ova file is named **GNS3 VM.ova**. ([Figure 2](https://github.com/Hsanokklis/MasteringEnterpriseNetwork24/assets/113212665/4b67fddc-016f-4231-b23a-847f46a2181c))
+* Select **File** --> **Import Appliance** --> **Import** ([Figure 1](https://github.com/Hsanokklis/MasteringEnterpriseNetwork24/assets/113212665/5abb6595-5aba-40c7-bbe1-ffd502297d5b)) and navigate to the .ova file that you just downloaded and unzipped. In this example, our .ova file is named **GNS3 VM.ova**. ([Figure 2](https://github.com/Hsanokklis/MasteringEnterpriseNetwork24/assets/113212665/4b67fddc-016f-4231-b23a-847f46a2181c))
 
 
 
