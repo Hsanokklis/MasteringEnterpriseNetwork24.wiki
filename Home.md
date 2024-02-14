@@ -7,9 +7,9 @@ Joe Eastman
 ***
 ## Section 1 
 
-### Chapter 1: About this Section
+### Chapter 1: [[About this Section]]
 
-### Chapter 2: Setting up the GNS3 Environment 
+### Chapter 2: [[Setting up the GNS3 Environment]] 
 
 
 
