@@ -79,23 +79,8 @@ _I had to do this_
 
 
 
-
-
-
-
-
-
-
-
 ## Troubleshooting 
 
-Error Message 
-
-![image](https://github.com/Hsanokklis/MasteringEnterpriseNetwork24/assets/113212665/c742f537-82b6-4be1-ad30-34dc16a7f7fd)
-
-Screen Display Settings
-
-![image](https://github.com/Hsanokklis/MasteringEnterpriseNetwork24/assets/113212665/56f7a660-724f-4ad0-980a-8ca38e7aabbd)
 
 
 
