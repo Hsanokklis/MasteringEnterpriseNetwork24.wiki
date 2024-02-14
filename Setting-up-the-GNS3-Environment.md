@@ -44,7 +44,14 @@
 
 * In the network settings, under Network Adapter 1, select the name of the host-only adapter drop-down arrow. Yes, even if the right name is already in the box. Just do it, and click OK. If you don’t do this, you will get a network error when you start the virtual machine
 
+![image](https://github.com/Hsanokklis/MasteringEnterpriseNetwork24/assets/113212665/286fb462-1b7e-4ece-95fb-5d8fb6690ddf)
+
+_I had to do this_
+
 * Start the GNS3 VM you just installed to ensure it runs properly. This is a very lightweight version of Linux. 
+
+![image](https://github.com/Hsanokklis/MasteringEnterpriseNetwork24/assets/113212665/fafecfc1-d004-439b-ae38-62e9873ab639)
+
 
 
 
