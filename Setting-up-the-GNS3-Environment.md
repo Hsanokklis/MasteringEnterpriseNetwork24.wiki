@@ -53,6 +53,20 @@ _I had to do this_
 ![image](https://github.com/Hsanokklis/MasteringEnterpriseNetwork24/assets/113212665/fafecfc1-d004-439b-ae38-62e9873ab639)
 
 
+![image](https://github.com/Hsanokklis/MasteringEnterpriseNetwork24/assets/113212665/0e1395e2-5628-487a-bd6f-3a84909de08c)
+
+* Launch GNS3 
+
+![image](https://github.com/Hsanokklis/MasteringEnterpriseNetwork24/assets/113212665/3afbb5e9-c702-423f-85e6-023f11b56445)
+
+![image](https://github.com/Hsanokklis/MasteringEnterpriseNetwork24/assets/113212665/fa948206-36f0-4fbd-af0b-2114b0180b6e)
+
+* Next, choose how to run your GNS3 network simulations by selecting **Run Applications in a Virtual machine.** 
+
+![image](https://github.com/Hsanokklis/MasteringEnterpriseNetwork24/assets/113212665/9a0756ac-dc5e-4126-adc7-44592cdff132)
+
+
+
 
 
 
