@@ -37,7 +37,29 @@
 * Download and launch [VirtualBox](https://www.virtualbox.org/wiki/Downloads) 
 * Select **File** --> **Import Appliance** --> **Import** ([Figure 1](https://github.com/Hsanokklis/MasteringEnterpriseNetwork24/assets/113212665/5abb6595-5aba-40c7-bbe1-ffd502297d5b)) and navigate to the .ova file that you just downloaded and unzipped. In this example, our .ova file is named **GNS3 VM.ova**. ([Figure 2](https://github.com/Hsanokklis/MasteringEnterpriseNetwork24/assets/113212665/4b67fddc-016f-4231-b23a-847f46a2181c))
 
+![image](https://github.com/Hsanokklis/MasteringEnterpriseNetwork24/assets/113212665/95161bf6-224c-4ad8-9d8d-237f72472fe7)
 
+* Click **Finish** to accept the default appliance settings 
+* Adjust the network settings of the GNS3 VM by selecting the VM and then selecting settings. 
+
+* In the network settings, under Network Adapter 1, select the name of the host-only adapter drop-down arrow. Yes, even if the right name is already in the box. Just do it, and click OK. If you don’t do this, you will get a network error when you start the virtual machine
+
+* Start the GNS3 VM you just installed to ensure it runs properly. This is a very lightweight version of Linux. 
+
+
+
+
+
+
+## Troubleshooting 
+
+Error Message 
+
+![image](https://github.com/Hsanokklis/MasteringEnterpriseNetwork24/assets/113212665/c742f537-82b6-4be1-ad30-34dc16a7f7fd)
+
+Screen Display Settings
+
+![image](https://github.com/Hsanokklis/MasteringEnterpriseNetwork24/assets/113212665/56f7a660-724f-4ad0-980a-8ca38e7aabbd)
 
 
 
