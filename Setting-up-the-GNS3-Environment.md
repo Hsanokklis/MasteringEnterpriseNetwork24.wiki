@@ -63,7 +63,22 @@ _I had to do this_
 
 * Next, choose how to run your GNS3 network simulations by selecting **Run Applications in a Virtual machine.** 
 
+* Accept the defaults for the Local Server Configuration and click **Next** 
+* You should get a message. Click **Next** 
+* GNS3 default setting is to use VMWare by default so you will get an error. Select **OK** and choose VirtualBox 
+* When you change the radio button, the GNS3 VM you imported and started in VirtualBox earlier should auto-populate. Use the default settings and click **Next**
+
 ![image](https://github.com/Hsanokklis/MasteringEnterpriseNetwork24/assets/113212665/9a0756ac-dc5e-4126-adc7-44592cdff132)
+
+![image](https://github.com/Hsanokklis/MasteringEnterpriseNetwork24/assets/113212665/45fde4ae-451f-4416-8746-2c6c2acc7ca2)
+
+* You should have a screen like the one in [Figure 14](https://eaglepubs.erau.edu/app/uploads/sites/10/2023/06/Picture14.png). The windows are adjustable, but the one to take note of is the “Servers Summary”. You should see your bare metal machine (In Figure 14 it is Dr. HVH) and the GNS3 VM both show green lights and details of how many resources are being used. If the server indicator light is still grey, power off the VM and restart GNS3
+
+![image](https://github.com/Hsanokklis/MasteringEnterpriseNetwork24/assets/113212665/e02856d0-e871-4591-8411-29549788a2b4)
+
+
+
+
 
 
 
