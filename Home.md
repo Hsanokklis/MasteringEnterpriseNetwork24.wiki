@@ -13,6 +13,9 @@ Link to textbook: https://eaglepubs.erau.edu/mastering-enterprise-networks-labs/
 
 ### Chapter 2: [[Setting up the GNS3 Environment]] 
 
+### Chapter 3: [[Adding a MikroTik Appliance in GNS3]]
+
+
 
 
 
